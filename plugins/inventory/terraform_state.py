@@ -517,6 +517,7 @@ class TerraformProviderInstance:
 
 PROVIDERS_CONFIG = [
     TerraformProviderInstance(provider_name="registry.terraform.io/hashicorp/aws", types=["aws_instance"]),
+    TerraformProviderInstance(provider_name="registry.opentofu.org/hashicorp/aws", types=["aws_instance"]),
     TerraformProviderInstance(
         provider_name="registry.terraform.io/hashicorp/azurerm",
         types=["azurerm_virtual_machine", "azurerm_linux_virtual_machine", "azurerm_windows_virtual_machine"],
